@@ -4462,6 +4462,10 @@ command execution (e.g. `$(cat file)`).
   
   *Default:* macOS: `/private/tmp`, Linux: `/var/tmp`.
 
+`HOMEBREW_USE_INTERNAL_API`
+
+: If set, test the new beta internal API for fetching formula and cask data.
+
 `HOMEBREW_UPDATE_TO_TAG`
 
 : If set, always use the latest stable tag (even if developer commands have been

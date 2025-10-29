@@ -518,6 +518,10 @@ module Homebrew
         default_text: "macOS: `/private/tmp`, Linux: `/var/tmp`.",
         default:      HOMEBREW_DEFAULT_TEMP,
       },
+      HOMEBREW_USE_INTERNAL_API:                 {
+        description: "If set, test the new beta internal API for fetching formula and cask data.",
+        boolean:     true,
+      },
       HOMEBREW_UPDATE_TO_TAG:                    {
         description: "If set, always use the latest stable tag (even if developer commands " \
                      "have been run).",
@@ -715,11 +719,6 @@ module Homebrew
       end
 
       [concurrency, 1].max
-    end
-
-    sig { returns(T::Boolean) }
-    def use_internal_api?
-      ENV["HOMEBREW_USE_INTERNAL_API"].present?
     end
   end
 end
